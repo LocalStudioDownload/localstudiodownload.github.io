@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://localstudiodownload.github.io/sitemap.xml

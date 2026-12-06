@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15131e">
+  <title>How To Visualize a Database Schema | Local Studio</title>
+  <meta name="description" content="Read an interactive database schema diagram, follow foreign keys and inspect SQL Server tables beside a database map.">
+  <link rel="canonical" href="https://localstudiodownload.github.io/database-schema-visualization/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Local Studio">
+  <meta property="og:title" content="How To Visualize a Database Schema | Local Studio">
+  <meta property="og:description" content="Read an interactive database schema diagram, follow foreign keys and inspect SQL Server tables beside a database map.">
+  <meta property="og:url" content="https://localstudiodownload.github.io/database-schema-visualization/">
+  <meta property="og:image" content="https://localstudiodownload.github.io/media/northwind-map.webp">
+  <meta property="og:image:alt" content="Northwind SQL Server schema map in Database Visualizer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to Content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" ><span class="brand-mark" aria-hidden="true"></span>Local Studio</a>
+      <nav aria-label="Main Navigation"><a href="/database-tools/">Database Tools</a><a href="/database-viewers/">Database File Viewers</a><a href="/database-schema-visualization/" aria-current="page">Schema Visualization</a><a href="/privacy-and-security/">Privacy and Security</a></nav>
+    </div>
+  </header>
+  <main id="content" class="shell"><header class="heading">
+    <h1>How To Visualize a Database Schema</h1><p>Start a schema review with one question, such as which tables tell you who placed an order and what they bought. An interactive diagram lets you follow the keys and check sample data as you go.</p>
+  </header>
+
+  <figure class="screenshot">
+    <a href="/media/northwind-map.webp"><img src="/media/northwind-map.webp" alt="Northwind SQL Server schema map in Database Visualizer" width="1920" height="1000" fetchpriority="high" decoding="async"></a>
+    <figcaption>Northwind schema and application connections in Database Visualizer.</figcaption>
+  </figure>
+  <div class="article">
+    <section class="prose"><h2>Find the Central Table</h2><p>Open a supported database in Database Visualizer. In Harborline Supply begin with Orders, then follow its foreign keys to the customer side and the order-line side.</p></section>
+<section class="prose"><h2>Check the Direction of Each Relationship</h2><p>Match the parent key to the child column. An order can have several order items. Joining Orders to OrderItems can therefore produce several rows for the same order.</p></section>
+<section class="prose"><h2>Open a Related Object</h2><p>Use a live panel to inspect sample rows without losing your place. Save an image for a design review or save the editable map to continue working later.</p></section>
+
+  </div>
+
+
+  <section class="band">
+    <h2>Related Guides</h2>
+    <div class="cards"><article class="card"><h3><a href="/database-visualizer/">Database Visualizer</a></h3><p>Follow database relationships on an interactive schema map, open live tables and queries, and save editable database diagrams.</p></article><article class="card"><h3><a href="/database-design/">Database Design</a></h3><p>Design tables, primary keys and relationships and inspect joins in the Local Database Studio visual query workbench.</p></article><article class="card"><h3><a href="/sql-server/">Microsoft SQL Server</a></h3><p>Open a Microsoft SQL Server database file or supported backup in your browser. Inspect tables, keys, views and stored procedure definitions without attaching the file to a live SQL Server instance.</p></article></div>
+  </section></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><p>Local Studio · Database Guides</p><nav aria-label="Project Links">
+      <a href="https://github.com/LocalStudioDownload">Local Studio on GitHub</a>
+      <a href="https://github.com/LocalStudioDownload/localstudiodownload.github.io">Site Source</a>
+      <a href="https://github.com/maxisrichards">Maxis Richards</a>
+      <a href="https://opentechnologymovement.org/">Open Technology Movement</a>
+    </nav></div>
+  </footer>
+</body>
+</html>

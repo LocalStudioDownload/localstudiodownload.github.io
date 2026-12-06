@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15131e">
+  <title>SQLite Database Viewer and Editor | Local Studio</title>
+  <meta name="description" content="Open a SQLite database in your browser, inspect its tables and indexes, run read-only SQL, and export a new copy after workspace edits.">
+  <link rel="canonical" href="https://localstudiodownload.github.io/sqlite/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Local Studio">
+  <meta property="og:title" content="SQLite Database Viewer and Editor | Local Studio">
+  <meta property="og:description" content="Open a SQLite database in your browser, inspect its tables and indexes, run read-only SQL, and export a new copy after workspace edits.">
+  <meta property="og:url" content="https://localstudiodownload.github.io/sqlite/">
+  <meta property="og:image" content="https://localstudiodownload.github.io/media/northwind-map.webp">
+  <meta property="og:image:alt" content="Northwind SQL Server schema map in Database Visualizer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to Content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" ><span class="brand-mark" aria-hidden="true"></span>Local Studio</a>
+      <nav aria-label="Main Navigation"><a href="/database-tools/">Database Tools</a><a href="/database-viewers/">Database File Viewers</a><a href="/database-schema-visualization/">Schema Visualization</a><a href="/privacy-and-security/">Privacy and Security</a></nav>
+    </div>
+  </header>
+  <main id="content" class="shell"><header class="heading">
+    <p class="crumb"><a href="/database-viewers/">Database File Viewers</a></p>
+    <h1>SQLite Database Viewer and Editor</h1><p>Open a SQLite database in your browser, inspect its tables and indexes, run read-only SQL, and export a new copy after workspace edits.</p>
+    <p class="file-types"><strong>File Types</strong> .sqlite, .sqlite3, .db, .db3, .s3db</p>
+  </header>
+  <div class="article"><section class="prose"><h2>Choose the Right File</h2><p>A .db suffix is shared by several file types. Use a file with the SQLite format signature or select SQLite if you know its source. If a live database uses write-ahead logging, create a consistent SQLite backup before copying it.</p></section>
+<section class="prose"><h2>Inspect the Data</h2><p>Select a table in Explorer to search and filter records. Run a SELECT query, then use Designer to inspect keys and links. Choose SQLite in Export to save the workspace as a separate database file.</p></section>
+<section class="prose"><h2>Check Compatibility</h2><p>A copied main file may lack uncheckpointed transactions from its WAL. Validate the exported copy in your SQLite tooling before replacing a production file.</p></section>
+  <div class="actions"><a href="https://localdatabasestudio.com/app/?guide=sample" class="button">Open Local Database Studio</a><a href="/database-viewers/" class="button secondary">Database File Viewers</a></div></div>
+  <section class="band">
+    <h2>Related Guides</h2>
+    <div class="cards"><article class="card"><h3><a href="/benchmarks/">SQLite Paging Benchmark</a></h3><p>Read the current Local Database Studio benchmark for opening a 731 MiB SQLite file and paging five million orders offline.</p></article><article class="card"><h3><a href="/database-design/">Database Design</a></h3><p>Design tables, primary keys and relationships and inspect joins in the Local Database Studio visual query workbench.</p></article><article class="card"><h3><a href="/database-conversion/">Database Conversion</a></h3><p>Use an offline database conversion workflow to move supported tables, rows and schemas between formats such as SQLite, SQL Server, SQL dumps, CSV and Excel.</p></article></div>
+  </section></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><p>Local Studio · Database Guides</p><nav aria-label="Project Links">
+      <a href="https://github.com/LocalStudioDownload">Local Studio on GitHub</a>
+      <a href="https://github.com/LocalStudioDownload/localstudiodownload.github.io">Site Source</a>
+      <a href="https://github.com/maxisrichards">Maxis Richards</a>
+      <a href="https://opentechnologymovement.org/">Open Technology Movement</a>
+    </nav></div>
+  </footer>
+</body>
+</html>

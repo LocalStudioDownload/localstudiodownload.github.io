@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15131e">
+  <title>Free Database File Viewer Guide | Local Studio</title>
+  <meta name="description" content="Find a local viewer for a SQL Server MDF or BAK, SQLite DB, Access MDB or ACCDB, SQL dump, BSON, DuckDB, Parquet or spreadsheet file.">
+  <link rel="canonical" href="https://localstudiodownload.github.io/database-viewers/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Local Studio">
+  <meta property="og:title" content="Free Database File Viewer Guide | Local Studio">
+  <meta property="og:description" content="Find a local viewer for a SQL Server MDF or BAK, SQLite DB, Access MDB or ACCDB, SQL dump, BSON, DuckDB, Parquet or spreadsheet file.">
+  <meta property="og:url" content="https://localstudiodownload.github.io/database-viewers/">
+  <meta property="og:image" content="https://localstudiodownload.github.io/media/studio-import-formats.jpg">
+  <meta property="og:image:alt" content="Local Database Studio file picker with nine database engines and CSV, JSON and Excel">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to Content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" ><span class="brand-mark" aria-hidden="true"></span>Local Studio</a>
+      <nav aria-label="Main Navigation"><a href="/database-tools/">Database Tools</a><a href="/database-viewers/" aria-current="page">Database File Viewers</a><a href="/database-schema-visualization/">Schema Visualization</a><a href="/privacy-and-security/">Privacy and Security</a></nav>
+    </div>
+  </header>
+  <main id="content" class="shell"><header class="heading">
+    <h1>Free Database File Viewer Guide</h1><p>Start with the format of the file you have. This guide covers database files, SQL dumps, document exports and spreadsheet data you can open from your device.</p>
+  </header>
+
+  <figure class="screenshot">
+    <a href="/media/studio-import-formats.jpg"><img src="/media/studio-import-formats.jpg" alt="Local Database Studio file picker with nine database engines and CSV, JSON and Excel" width="1912" height="901" fetchpriority="high" decoding="async"></a>
+    <figcaption>Choose a format, drop a file, or try the built-in sample.</figcaption>
+  </figure>
+  <div class="article">
+    <section class="prose"><h2>Find the File’s Source</h2><p>An MDF usually comes from SQL Server. An ACCDB or MDB usually comes from Access. A .db extension is ambiguous, and a .sql file could be a dump from several engines. Check which tool created it before importing.</p></section>
+<section class="prose"><h2>Open the File</h2><p>Choose the matching format in Local Database Studio or drop it into the workspace for detection. Open a table to see its columns and rows. If names or types look unexpected, check how the source export was created.</p></section>
+
+  </div>
+
+  <section class="band" id="formats">
+    <h2>Database Engines and File Formats</h2>
+    <form class="filter" role="search" hidden>
+      <label for="file-format">Find an Engine or File Extension</label>
+      <input type="search" id="file-format" placeholder="Search SQLite, .mdf, Parquet…" aria-controls="format-directory">
+      <p id="filter-status" role="status"></p>
+    </form>
+    <div class="formats" id="format-directory">
+      <a class="format" href="/sql-server/"><strong>Microsoft SQL Server</strong><span>.mdf, .bak, .bacpac, .dacpac</span></a>
+<a class="format" href="/sqlite/"><strong>SQLite</strong><span>.sqlite, .sqlite3, .db, .db3, .s3db</span></a>
+<a class="format" href="/postgresql/"><strong>PostgreSQL</strong><span>Plain SQL dumps, including gzip copies</span></a>
+<a class="format" href="/mysql/"><strong>MySQL</strong><span>Plain MySQL SQL dumps</span></a>
+<a class="format" href="/mariadb/"><strong>MariaDB</strong><span>Plain MariaDB SQL dumps</span></a>
+<a class="format" href="/oracle/"><strong>Oracle Database</strong><span>.sql and .ddl scripts</span></a>
+<a class="format" href="/microsoft-access/"><strong>Microsoft Access</strong><span>.accdb, .mdb</span></a>
+<a class="format" href="/duckdb/"><strong>DuckDB</strong><span>.duckdb, .parquet</span></a>
+<a class="format" href="/mongodb/"><strong>MongoDB</strong><span>.bson, JSON and MongoDB Extended JSON</span></a>
+<a class="format" href="/csv/"><strong>CSV and TSV</strong><span>.csv, .tsv</span></a>
+<a class="format" href="/json/"><strong>JSON</strong><span>.json, .jsonl and NDJSON</span></a>
+<a class="format" href="/excel/"><strong>Microsoft Excel</strong><span>.xlsx</span></a>
+    </div>
+  </section><script src="/assets/filter.js" defer></script>
+  <section class="band">
+    <h2>Related Guides</h2>
+    <div class="cards"><article class="card"><h3><a href="/local-database-studio/">Local Database Studio</a></h3><p>Learn to open database files, explore tables, run read-only SQL, design tables and export data in Local Database Studio.</p></article><article class="card"><h3><a href="/database-conversion/">Database Conversion</a></h3><p>Use an offline database conversion workflow to move supported tables, rows and schemas between formats such as SQLite, SQL Server, SQL dumps, CSV and Excel.</p></article><article class="card"><h3><a href="/privacy-and-security/">Privacy and Security</a></h3><p>Understand local database processing, standalone HTML downloads, browser file permissions and what you need to work offline.</p></article></div>
+  </section></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><p>Local Studio · Database Guides</p><nav aria-label="Project Links">
+      <a href="https://github.com/LocalStudioDownload">Local Studio on GitHub</a>
+      <a href="https://github.com/LocalStudioDownload/localstudiodownload.github.io">Site Source</a>
+      <a href="https://github.com/maxisrichards">Maxis Richards</a>
+      <a href="https://opentechnologymovement.org/">Open Technology Movement</a>
+    </nav></div>
+  </footer>
+</body>
+</html>

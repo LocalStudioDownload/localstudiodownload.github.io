@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15131e">
+  <title>How To Convert Between Database File Formats | Local Studio</title>
+  <meta name="description" content="Use an offline database conversion workflow to move supported tables, rows and schemas between formats such as SQLite, SQL Server, SQL dumps, CSV and Excel.">
+  <link rel="canonical" href="https://localstudiodownload.github.io/database-conversion/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Local Studio">
+  <meta property="og:title" content="How To Convert Between Database File Formats | Local Studio">
+  <meta property="og:description" content="Use an offline database conversion workflow to move supported tables, rows and schemas between formats such as SQLite, SQL Server, SQL dumps, CSV and Excel.">
+  <meta property="og:url" content="https://localstudiodownload.github.io/database-conversion/">
+  <meta property="og:image" content="https://localstudiodownload.github.io/media/studio-export.jpg">
+  <meta property="og:image:alt" content="Local Database Studio export workspace with tables, views and destination formats">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to Content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" ><span class="brand-mark" aria-hidden="true"></span>Local Studio</a>
+      <nav aria-label="Main Navigation"><a href="/database-tools/">Database Tools</a><a href="/database-viewers/">Database File Viewers</a><a href="/database-schema-visualization/">Schema Visualization</a><a href="/privacy-and-security/">Privacy and Security</a></nav>
+    </div>
+  </header>
+  <main id="content" class="shell"><header class="heading">
+    <h1>How To Convert Between Database File Formats</h1><p>The export format determines what comes across. Use the export report and a small test run to check records, column types, keys and views before converting a complete database.</p>
+  </header>
+
+  <figure class="screenshot">
+    <a href="/media/studio-export.jpg"><img src="/media/studio-export.jpg" alt="Local Database Studio export workspace with tables, views and destination formats" width="1912" height="901" fetchpriority="high" decoding="async"></a>
+    <figcaption>Choose objects and a destination in the Export workspace.</figcaption>
+  </figure>
+  <div class="article">
+    <section class="prose"><h2>Identify Source and Destination</h2><p>Open the source in Studio or Visualizer. A SQLite database can be exported as a SQL Server BACPAC for evaluation. Use CSV or XLSX for tabular exchange, and a database format when you need supported keys and schema objects.</p></section>
+<section class="prose"><h2>Export a Small Slice First</h2><p>Choose a table that includes representative dates, nulls, numeric data and identifiers. Select the destination and review its export options. Download the output and read the export report when included.</p></section>
+<section class="prose"><h2>Verify in the Destination Tool</h2><p>Open the result in the target database or viewer. Compare table and row counts, spot-check values, and verify constraints and views you intend to use. Review vendor-specific SQL or types before migrating dependent applications.</p></section>
+
+  </div>
+
+
+  <section class="band">
+    <h2>Related Guides</h2>
+    <div class="cards"><article class="card"><h3><a href="/database-viewers/">Database File Viewers</a></h3><p>Find a local viewer for a SQL Server MDF or BAK, SQLite DB, Access MDB or ACCDB, SQL dump, BSON, DuckDB, Parquet or spreadsheet file.</p></article><article class="card"><h3><a href="/sql-server/">Microsoft SQL Server</a></h3><p>Open a Microsoft SQL Server database file or supported backup in your browser. Inspect tables, keys, views and stored procedure definitions without attaching the file to a live SQL Server instance.</p></article><article class="card"><h3><a href="/sqlite/">SQLite</a></h3><p>Open a SQLite database in your browser, inspect its tables and indexes, run read-only SQL, and export a new copy after workspace edits.</p></article></div>
+  </section></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><p>Local Studio · Database Guides</p><nav aria-label="Project Links">
+      <a href="https://github.com/LocalStudioDownload">Local Studio on GitHub</a>
+      <a href="https://github.com/LocalStudioDownload/localstudiodownload.github.io">Site Source</a>
+      <a href="https://github.com/maxisrichards">Maxis Richards</a>
+      <a href="https://opentechnologymovement.org/">Open Technology Movement</a>
+    </nav></div>
+  </footer>
+</body>
+</html>

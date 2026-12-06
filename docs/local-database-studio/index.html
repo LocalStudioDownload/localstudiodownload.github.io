@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15131e">
+  <title>Local Database Studio Workflow Guide | Local Studio</title>
+  <meta name="description" content="Learn to open database files, explore tables, run read-only SQL, design tables and export data in Local Database Studio.">
+  <link rel="canonical" href="https://localstudiodownload.github.io/local-database-studio/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Local Studio">
+  <meta property="og:title" content="Local Database Studio Workflow Guide | Local Studio">
+  <meta property="og:description" content="Learn to open database files, explore tables, run read-only SQL, design tables and export data in Local Database Studio.">
+  <meta property="og:url" content="https://localstudiodownload.github.io/local-database-studio/">
+  <meta property="og:image" content="https://localstudiodownload.github.io/media/studio-query-designer.jpg">
+  <meta property="og:image:alt" content="Local Database Studio visual query designer with related Harborline Supply tables">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to Content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" ><span class="brand-mark" aria-hidden="true"></span>Local Studio</a>
+      <nav aria-label="Main Navigation"><a href="/database-tools/">Database Tools</a><a href="/database-viewers/">Database File Viewers</a><a href="/database-schema-visualization/">Schema Visualization</a><a href="/privacy-and-security/">Privacy and Security</a></nav>
+    </div>
+  </header>
+  <main id="content" class="shell"><header class="heading">
+    <h1>Local Database Studio Workflow Guide</h1><p>Use this walkthrough to go from a database file to a query result, a schema change or a new export in the standalone browser workspace.</p><div class="actions"><a href="https://localdatabasestudio.com/app/?guide=sample" class="button">Try Local Database Studio</a><a href="https://localdatabasestudio.com/" class="button secondary">Official Product Site</a></div>
+  </header>
+
+  <figure class="screenshot">
+    <a href="/media/studio-query-designer.jpg"><img src="/media/studio-query-designer.jpg" alt="Local Database Studio visual query designer with related Harborline Supply tables" width="1912" height="901" fetchpriority="high" decoding="async"></a>
+    <figcaption>Visual query design with a saved Harborline Supply query.</figcaption>
+  </figure>
+  <div class="article">
+    <section class="prose"><h2>Open and Explore</h2><p>Open Harborline Supply from Try a Sample. In Explorer, choose dbo.Orders to see records alongside the object catalog. Search the grid, sort a column or use its filter button to narrow results.</p></section>
+<section class="prose"><h2>Run a Read-Only Query</h2><p>Choose T-SQL for the SQL Server sample and run SELECT TOP 10 * FROM [Orders]; in the Query Editor. The local query engine translates supported syntax into SQLite operations. Open the result export menu to save the rows you need.</p></section>
+<section class="prose"><h2>Design and Export</h2><p>Open Designer and choose Recent Customer Orders from the saved queries. Compare connected tables with the SQL and Results tabs. Use Export to save supported tables, views and other objects into a destination format. Check the export report for object coverage.</p></section>
+<section class="prose"><h2>Work With JSON and Excel</h2><p>JSON opens with a grid and Code view. Use Smart Analyzer to identify records in arrays and select columns. Excel XLSX data can be imported as tables for browsing and queries.</p></section>
+
+  </div>
+  <section class="band"><h2>Workspace Screenshots</h2><div class="gallery"><figure class="screenshot">
+    <a href="/media/studio-export.jpg"><img src="/media/studio-export.jpg" alt="Local Database Studio export workspace with tables, views and destination formats" width="1912" height="901" loading="lazy" decoding="async"></a>
+    <figcaption>Choose objects and a destination in the Export workspace.</figcaption>
+  </figure><figure class="screenshot">
+    <a href="/media/studio-explorer.jpg"><img src="/media/studio-explorer.jpg" alt="Local Database Studio Explorer with a query editor, SQL Server table catalog and populated result grid" width="1912" height="901" loading="lazy" decoding="async"></a>
+    <figcaption>Explorer on the Harborline Supply SQL Server sample.</figcaption>
+  </figure><figure class="screenshot">
+    <a href="/media/studio-order-records-light.jpg"><img src="/media/studio-order-records-light.jpg" alt="Local Database Studio showing Harborline Supply orders in the light theme" width="1912" height="901" loading="lazy" decoding="async"></a>
+    <figcaption>Explorer with the Orders table open in the light theme.</figcaption>
+  </figure></div></section>
+
+  <section class="band">
+    <h2>Related Guides</h2>
+    <div class="cards"><article class="card"><h3><a href="/database-viewers/">Database File Viewers</a></h3><p>Find a local viewer for a SQL Server MDF or BAK, SQLite DB, Access MDB or ACCDB, SQL dump, BSON, DuckDB, Parquet or spreadsheet file.</p></article><article class="card"><h3><a href="/database-design/">Database Design</a></h3><p>Design tables, primary keys and relationships and inspect joins in the Local Database Studio visual query workbench.</p></article><article class="card"><h3><a href="/database-conversion/">Database Conversion</a></h3><p>Use an offline database conversion workflow to move supported tables, rows and schemas between formats such as SQLite, SQL Server, SQL dumps, CSV and Excel.</p></article><article class="card"><h3><a href="/benchmarks/">SQLite Paging Benchmark</a></h3><p>Read the current Local Database Studio benchmark for opening a 731 MiB SQLite file and paging five million orders offline.</p></article></div>
+  </section></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><p>Local Studio · Database Guides</p><nav aria-label="Project Links">
+      <a href="https://github.com/LocalStudioDownload">Local Studio on GitHub</a>
+      <a href="https://github.com/LocalStudioDownload/localstudiodownload.github.io">Site Source</a>
+      <a href="https://github.com/maxisrichards">Maxis Richards</a>
+      <a href="https://opentechnologymovement.org/">Open Technology Movement</a>
+    </nav></div>
+  </footer>
+</body>
+</html>
