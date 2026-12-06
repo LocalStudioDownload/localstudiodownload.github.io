@@ -10,18 +10,18 @@ export const pagingMetrics = [
 ];
 
 export const images = {
-  northwind: ["northwind-map.webp", "Northwind SQL Server schema map in Database Visualizer", "Northwind schema and application connections in Database Visualizer."],
+  harborline: ["northwind-map.webp", "Harborline Supply schema map in Database Visualizer", "The built-in Harborline Supply sample map and its grouped database objects."],
   explorer: ["studio-explorer.jpg", "Local Database Studio Explorer with a query editor, SQL Server table catalog and populated result grid", "Explorer on the Harborline Supply SQL Server sample."],
-  light: ["studio-order-records-light.jpg", "Local Database Studio showing Harborline Supply orders in the light theme", "Explorer with the Orders table open in the light theme."],
+  light: ["studio-order-records-light.jpg", "Local Database Studio showing the next page of Harborline Supply orders", "A second page of the Orders table in Explorer."],
   designer: ["studio-query-designer.jpg", "Local Database Studio visual query designer with related Harborline Supply tables", "Visual query design with a saved Harborline Supply query."],
   export: ["studio-export.jpg", "Local Database Studio export workspace with tables, views and destination formats", "Choose objects and a destination in the Export workspace."],
   import: ["studio-import-formats.jpg", "Local Database Studio file picker with nine database engines and CSV, JSON and Excel", "Choose a format, drop a file, or try the built-in sample."],
-  security: ["studio-security.jpg", "Local Database Studio Security panel with the local security check", "The application provides a local security check."],
+  security: ["studio-security.jpg", "Local Database Studio Security panel with the local security check", "The Security panel checks local protections over the populated Orders workspace."],
   columns: ["studio-table-designer.jpg", "Local Database Studio table designer showing Orders columns, data types and the primary key", "Column and primary-key design for the Orders table."],
   relationship: ["studio-relationship-designer.jpg", "Local Database Studio drawing the foreign key between Orders and Customers", "The foreign key from Orders to Customers."],
   scale: ["studio-sqlite-five-million-orders.jpg", "Local Database Studio showing SQLite orders 4,999,951 through 5,000,000", "The final 50 rows of the Harbor Supply SQLite benchmark fixture."],
   table: ["visualizer-live-table.jpg", "Database Visualizer with the Harborline Supply Orders table open on the canvas", "A live Orders panel beside the schema on the canvas."],
-  mapLight: ["visualizer-fitted-map.jpg", "Database Visualizer showing the Harborline Supply canvas and a live Orders panel in the light theme", "The Harborline Supply map with a live Orders panel in the light theme."],
+  mapLight: ["visualizer-fitted-map.jpg", "Database Visualizer showing the fitted Harborline Supply map", "The Harborline Supply map fitted to the canvas."],
   visualizerExport: ["visualizer-export-confirmed.jpg", "Database Visualizer Export workspace showing sample database objects and destination formats", "The Export workspace in Database Visualizer."]
 };
 
@@ -69,7 +69,7 @@ export const guides = [
     intro: "Use Database Visualizer to trace how tables and queries fit together. Start with the sample, open a live table on the canvas, then save a map for later.",
     action: [visualizer + "/app/?guide=sample", "Try Database Visualizer"],
     secondary: [visualizer + "/", "Official Product Site"],
-    image: "northwind",
+    image: "harborline",
     sections: [
       ["Open the Sample Schema", "Choose Try a Sample. In Schema Explorer, find Orders and identify which tables connect to it. Fit the canvas to see the larger layout and zoom back in to inspect individual keys."],
       ["Inspect Live Objects", "Open the Orders table panel from Schema Explorer to examine records alongside the map. Open a view or query panel to inspect its supported local results. Stored procedure panels can show the procedure definition."],
@@ -96,7 +96,7 @@ export const guides = [
     slug: "database-schema-visualization", label: "Schema Visualization", title: "How To Visualize a Database Schema",
     description: "Read an interactive database schema diagram, follow foreign keys and inspect SQL Server tables beside a database map.",
     intro: "Start a schema review with one question, such as which tables tell you who placed an order and what they bought. An interactive diagram lets you follow the keys and check sample data as you go.",
-    image: "northwind",
+    image: "harborline",
     sections: [
       ["Find the Central Table", "Open a supported database in Database Visualizer. In Harborline Supply begin with Orders, then follow its foreign keys to the customer side and the order-line side."],
       ["Check the Direction of Each Relationship", "Match the parent key to the child column. An order can have several order items. Joining Orders to OrderItems can therefore produce several rows for the same order."],

@@ -8,7 +8,7 @@ const home = {
   slug: "", label: "Local Studio", title: "Database Tools and File Format Guides",
   description: "Local Studio guides for opening, querying, designing and converting SQL Server, SQLite, PostgreSQL, MySQL, Access and other database files.",
   intro: "Find out how to open a database file, query its records, trace relationships or convert it. These guides cover nine database engines, plus CSV, JSON and Excel.",
-  image: "northwind"
+  image: "harborline"
 };
 const pages = [home, ...guides, ...formats.map(format => ({
   ...format, label: format.name, description: format.intro
@@ -27,7 +27,7 @@ const externalLink = (url, label) => link(url, label);
 
 function screenshot(key, hero = false) {
   const [file, alt, caption] = images[key];
-  const dimensions = key === "northwind" ? 'width="1920" height="1000"' : 'width="1912" height="901"';
+  const dimensions = 'width="1920" height="1080"';
   return `<figure class="screenshot">
     <a href="/media/${file}"><img src="/media/${file}" alt="${escape(alt)}" ${dimensions} ${hero ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></a>
     <figcaption>${escape(caption)}</figcaption>
@@ -74,7 +74,7 @@ function homeBody() {
     <div class="hero-copy"><h1>${escape(home.title)}</h1><p>${escape(home.intro)}</p>
       <div class="actions">${link("#formats", "Browse Database Formats", ' class="button"')}${link("/database-tools/", "Explore Database Tools", ' class="button secondary"')}</div>
     </div>
-    ${screenshot("northwind", true)}
+    ${screenshot("harborline", true)}
   </section>
   ${directory()}
   ${cards(["local-database-studio", "database-visualizer", "database-conversion", "privacy-and-security"], "Start With a Workflow")}
@@ -115,7 +115,7 @@ function formatBody(format) {
 
 function document(page, body, indexable = true) {
   const title = page.title + " | Local Studio";
-  const image = images[page.image || "northwind"];
+  const image = images[page.image || "harborline"];
   const social = indexable ? `<link rel="canonical" href="${canonical(page.slug)}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Local Studio">
@@ -147,6 +147,8 @@ function document(page, body, indexable = true) {
   <main id="content" class="shell">${body}</main>
   <footer class="site-footer">
     <div class="shell footer-inner"><p>Local Studio · Database Guides</p><nav aria-label="Project Links">
+      ${externalLink(org + "/local-database-studio-app", "Local Database Studio Repository")}
+      ${externalLink(org + "/database-visualizer-app", "Database Visualizer Repository")}
       ${externalLink(org, "Local Studio on GitHub")}
       ${externalLink(repo, "Site Source")}
       ${externalLink("https://github.com/maxisrichards", "Maxis Richards")}
