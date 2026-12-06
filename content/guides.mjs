@@ -10,7 +10,7 @@ export const pagingMetrics = [
 ];
 
 export const images = {
-  harborline: ["northwind-map.webp", "Harborline Supply schema map in Database Visualizer", "The built-in Harborline Supply sample map and its grouped database objects."],
+  harborline: ["harborline-schema.webp", "Harborline Supply schema map in Database Visualizer", "The built-in Harborline Supply sample map and its grouped database objects."],
   explorer: ["studio-explorer.jpg", "Local Database Studio Explorer with a query editor, SQL Server table catalog and populated result grid", "Explorer on the Harborline Supply SQL Server sample."],
   light: ["studio-order-records-light.jpg", "Local Database Studio showing the next page of Harborline Supply orders", "A second page of the Orders table in Explorer."],
   designer: ["studio-query-designer.jpg", "Local Database Studio visual query designer with related Harborline Supply tables", "Visual query design with a saved Harborline Supply query."],
