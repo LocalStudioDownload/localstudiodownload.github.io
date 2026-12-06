@@ -3,6 +3,8 @@ import { formats } from "./content/formats.mjs";
 import { guides, images, org, pagingMetrics, repo, studio } from "./content/guides.mjs";
 
 const site = "https://localstudiodownload.github.io";
+const jsonShowcase = site + "/json-visualizer-app/";
+const jsonRepository = org + "/json-visualizer-app";
 const output = new URL("./docs/", import.meta.url);
 const home = {
   slug: "", label: "Local Studio", title: "Database Tools and File Format Guides",
@@ -79,7 +81,7 @@ function homeBody() {
   ${directory()}
   ${cards(["local-database-studio", "database-visualizer", "database-conversion", "privacy-and-security"], "Start With a Workflow")}
   <section class="band"><h2>Five Million SQLite Orders</h2>${metrics()}<p class="benchmark-link">${pageLink("benchmarks")}</p></section>
-  <section class="prose band"><h2>JSON Visualizer</h2><p>The standalone JSON Visualizer is in development. You can explore supported JSON files today in Local Database Studio.</p><p>${pageLink("json")}</p></section>`;
+  <section class="prose band"><h2>JSON Visualizer</h2><p>Open nested JSON as an editable grid or an interactive map. The standalone HTML works offline and supports JSON, JSON Lines, NDJSON, and gzip copies.</p><p>${link(jsonShowcase, "Explore JSON Visualizer")} · ${link(jsonRepository, "JSON Visualizer Repository")} · ${pageLink("json")}</p></section>`;
 }
 
 function guideBody(page) {
@@ -99,6 +101,7 @@ function guideBody(page) {
 }
 
 function formatBody(format) {
+  const json = format.slug === "json";
   return `<header class="heading">
     <p class="crumb">${pageLink("database-viewers")}</p>
     <h1>${escape(format.title)}</h1><p>${escape(format.intro)}</p>
@@ -109,7 +112,9 @@ function formatBody(format) {
     ["Inspect the Data", format.task],
     ["Check Compatibility", format.limit]
   ])}
-  <div class="actions">${link(studio + "/app/?guide=sample", "Open Local Database Studio", ' class="button"')}${pageLink("database-viewers", ' class="button secondary"')}</div></div>
+  <div class="actions">${json
+    ? link(jsonShowcase, "Explore JSON Visualizer", ' class="button"') + link(jsonRepository, "JSON Visualizer Repository", ' class="button secondary"')
+    : link(studio + "/app/?guide=sample", "Open Local Database Studio", ' class="button"') + pageLink("database-viewers", ' class="button secondary"')}</div></div>
   ${cards(format.related)}`;
 }
 

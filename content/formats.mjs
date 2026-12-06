@@ -90,12 +90,12 @@ export const formats = [
     related: ["excel", "duckdb", "database-conversion"]
   },
   {
-    slug: "json", name: "JSON", files: ".json, .jsonl and NDJSON",
+    slug: "json", name: "JSON", files: ".json, .jsonl, .ndjson and gzip copies",
     title: "JSON and JSON Lines Data Viewer",
-    intro: "Open JSON or JSON Lines locally. Use the JSON grid and Code view in Local Database Studio to inspect nested records and turn supported collections into tables.",
+    intro: "Open JSON, JSON Lines, and NDJSON offline. JSON Visualizer maps nested objects and arrays and finds collections you can browse or edit in a grid.",
     tip: "Use JSON for ordinary objects, arrays and line-delimited JSON. Choose MongoDB when your file is a BSON or MongoDB Extended JSON collection export.",
     task: "Use Smart Analyzer to identify a record array and check which nested values became columns. Inspect a few samples in Code view before relying on a flattened export.",
-    limit: "Fields and arrays can have different shapes across records. Confirm that the selected columns represent the data you want. The standalone JSON Visualizer is in development.",
+    limit: "Fields and arrays can have different shapes across records. Confirm the selected columns represent the data you want. JSON Visualizer exports line-based inputs as a JSON array.",
     related: ["mongodb", "csv", "local-database-studio"]
   },
   {
