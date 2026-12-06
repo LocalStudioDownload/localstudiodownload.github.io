@@ -12,8 +12,8 @@
   <meta property="og:title" content="Open and Page Five Million SQLite Records | Local Studio">
   <meta property="og:description" content="Read the current Local Database Studio benchmark for opening a 731 MiB SQLite file and paging five million orders offline.">
   <meta property="og:url" content="https://localstudiodownload.github.io/benchmarks/">
-  <meta property="og:image" content="https://localstudiodownload.github.io/media/northwind-map.webp">
-  <meta property="og:image:alt" content="Northwind SQL Server schema map in Database Visualizer">
+  <meta property="og:image" content="https://localstudiodownload.github.io/media/studio-sqlite-five-million-orders.jpg">
+  <meta property="og:image:alt" content="Local Database Studio showing SQLite orders 4,999,951 through 5,000,000">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -29,12 +29,15 @@
     <h1>Open and Page Five Million SQLite Records</h1><p>Local Database Studio opened a 731 MiB SQLite database with five million orders and read 50-row pages in milliseconds. We tested the current public standalone build offline in Microsoft Edge.</p>
   </header>
   <dl class="metrics" aria-label="SQLite Benchmark Results"><div><dt>Fastest File Open</dt><dd class="metric-number">619 ms</dd><dd>Three runs ranged from 619 to 700 ms. Median 671 ms.</dd></div><div><dt>Median 50-Row Read</dt><dd class="metric-number">1.0 ms</dd><dd>2.4 ms at the 95th percentile across 180 page reads.</dd></div><div><dt>Median Seek to Grid Update</dt><dd class="metric-number">45.1 ms</dd><dd>72.6 ms at the 95th percentile across 105 seek gestures.</dd></div></dl>
-
+  <figure class="screenshot">
+    <a href="/media/studio-sqlite-five-million-orders.jpg"><img src="/media/studio-sqlite-five-million-orders.jpg" alt="Local Database Studio showing SQLite orders 4,999,951 through 5,000,000" width="1912" height="901" fetchpriority="high" decoding="async"></a>
+    <figcaption>The final 50 rows of the Harbor Supply SQLite benchmark fixture.</figcaption>
+  </figure>
   <div class="article">
     <section class="prose"><h2>File Open</h2><p>The three measured opens took 619.4, 670.5 and 700.4 ms. Timing started when the test passed the SQLite file to the app’s file picker and ended when the Explorer workspace was ready.</p></section>
 <section class="prose"><h2>Reading and Display</h2><p>The reader benchmark cycled through the first ten 50-row pages. The seek benchmark used Explorer’s range control to jump across the table and checked the row IDs in the grid, including the final page ending at order five million. The seek reader took 3.3 ms at the median and 9.3 ms at the 95th percentile. The grid-update timing includes the work after the reader returns.</p></section>
 <section class="prose"><h2>Test Setup</h2><p>Measured December 6, 2026, in three fresh offline Microsoft Edge 158.0.4370.45 sessions on Windows with an Intel Core i5-1334U. The operating-system file cache was left enabled. The measured build matched the public download byte for byte. Times apply to this SQLite fixture and its indexed Orders table.</p></section>
-
+    <ul><li><a href="/evidence/sqlite-paging-2026-12-06.json">Raw Timing Data and Build Checksum</a></li></ul>
   </div>
 
 

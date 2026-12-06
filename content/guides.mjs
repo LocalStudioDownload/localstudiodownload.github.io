@@ -19,8 +19,10 @@ export const images = {
   security: ["studio-security.jpg", "Local Database Studio Security panel with the local security check", "The application provides a local security check."],
   columns: ["studio-table-designer.jpg", "Local Database Studio table designer showing Orders columns, data types and the primary key", "Column and primary-key design for the Orders table."],
   relationship: ["studio-relationship-designer.jpg", "Local Database Studio drawing the foreign key between Orders and Customers", "The foreign key from Orders to Customers."],
+  scale: ["studio-sqlite-five-million-orders.jpg", "Local Database Studio showing SQLite orders 4,999,951 through 5,000,000", "The final 50 rows of the Harbor Supply SQLite benchmark fixture."],
   table: ["visualizer-live-table.jpg", "Database Visualizer with the Harborline Supply Orders table open on the canvas", "A live Orders panel beside the schema on the canvas."],
-  mapLight: ["visualizer-fitted-map.jpg", "Database Visualizer showing the Harborline Supply canvas and a live Orders panel in the light theme", "The Harborline Supply map with a live Orders panel in the light theme."]
+  mapLight: ["visualizer-fitted-map.jpg", "Database Visualizer showing the Harborline Supply canvas and a live Orders panel in the light theme", "The Harborline Supply map with a live Orders panel in the light theme."],
+  visualizerExport: ["visualizer-export-confirmed.jpg", "Database Visualizer Export workspace showing sample database objects and destination formats", "The Export workspace in Database Visualizer."]
 };
 
 export const guides = [
@@ -73,7 +75,7 @@ export const guides = [
       ["Inspect Live Objects", "Open the Orders table panel from Schema Explorer to examine records alongside the map. Open a view or query panel to inspect its supported local results. Stored procedure panels can show the procedure definition."],
       ["Save the Diagram", "Use the canvas snapshot controls to save an image of the map. Save the editable layout as JSON when you want to reopen it. Use the separate Export workspace when you need to convert the database itself."]
     ],
-    gallery: ["table", "mapLight"],
+    gallery: ["table", "mapLight", "visualizerExport"],
     cards: ["database-schema-visualization", "database-design", "database-conversion", "sql-server"]
   },
   {
@@ -132,11 +134,13 @@ export const guides = [
     description: "Read the current Local Database Studio benchmark for opening a 731 MiB SQLite file and paging five million orders offline.",
     intro: "Local Database Studio opened a 731 MiB SQLite database with five million orders and read 50-row pages in milliseconds. We tested the current public standalone build offline in Microsoft Edge.",
     metrics: true,
+    image: "scale",
     sections: [
       ["File Open", "The three measured opens took 619.4, 670.5 and 700.4 ms. Timing started when the test passed the SQLite file to the app’s file picker and ended when the Explorer workspace was ready."],
       ["Reading and Display", "The reader benchmark cycled through the first ten 50-row pages. The seek benchmark used Explorer’s range control to jump across the table and checked the row IDs in the grid, including the final page ending at order five million. The seek reader took 3.3 ms at the median and 9.3 ms at the 95th percentile. The grid-update timing includes the work after the reader returns."],
       ["Test Setup", "Measured December 6, 2026, in three fresh offline Microsoft Edge 158.0.4370.45 sessions on Windows with an Intel Core i5-1334U. The operating-system file cache was left enabled. The measured build matched the public download byte for byte. Times apply to this SQLite fixture and its indexed Orders table."]
     ],
+    links: [["/evidence/sqlite-paging-2026-12-06.json", "Raw Timing Data and Build Checksum"]],
     cards: ["sqlite", "local-database-studio"]
   }
 ];
